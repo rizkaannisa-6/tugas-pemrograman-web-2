@@ -7,7 +7,6 @@
         @csrf
         @method('put')
 
-
         <div class="mb-3">
             <label for="no_rekam_medis" class="form-label">No Rekam Medis</label>
             <input type="text" class="form-control @error('no_rekam_medis') is-invalid @enderror" id="no_rekam_medis"

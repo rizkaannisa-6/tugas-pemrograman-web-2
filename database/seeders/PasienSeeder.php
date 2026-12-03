@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\Pasien;
 use Illuminate\Database\Seeder;
 
 class PasienSeeder extends Seeder
@@ -12,6 +12,7 @@ class PasienSeeder extends Seeder
      */
     public function run(): void
     {
-        //
+        Pasien::factory(150)->create();
+
     }
 }
