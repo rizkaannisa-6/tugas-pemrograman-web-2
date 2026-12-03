@@ -81,8 +81,6 @@
             @enderror
         </div>
 
-
-
         <a class="btn btn-warning" href="{{ route('dokter.index') }}" role="button">Back</a>
         <button type="submit" class="btn btn-primary">Submit</button>
     </form>
