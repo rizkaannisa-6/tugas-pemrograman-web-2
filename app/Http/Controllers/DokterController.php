@@ -109,6 +109,7 @@ class DokterController extends Controller
      */
     public function destroy(Dokter $dokter)
     {
-        //
+        $dokter->delete();
+        return to_route('dokter.index')->withSuccess('Data dokter berhasil dihapus');
     }
 }
