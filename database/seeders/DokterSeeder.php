@@ -12,6 +12,6 @@ class DokterSeeder extends Seeder
      */
     public function run(): void
     {
-        Dokter::factory(150)->create();
+        Dokter::factory(10)->create();
     }
 }

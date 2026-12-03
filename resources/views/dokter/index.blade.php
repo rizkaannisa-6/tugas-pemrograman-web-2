@@ -14,13 +14,12 @@
         <thead class="table-primary align-middle text-center">
             <tr>
                 <th scope="col">#</th>
-                <th scope="col">No Rekam Medis</th>
                 <th scope="col">Nama Dokter</th>
-                <th scope="col">Jenis Kelamin</th>
-                <th scope="col">Tanggal Lahir</th>
+                <th scope="col">Nomor SIP</th>
+                <th scope="col">Spesialisasi</th>
+                <th scope="col">Nomor HP</th>
                 <th scope="col">Alamat</th>
-                <th scope="col">No Telepon</th>
-                <th scope="col">Golongan Darah</th>
+                <th scope="col">Status</th>
                 <th scope="col">Aksi</th>
             </tr>
         </thead>
@@ -29,13 +28,12 @@
             @foreach ($dokters as $dokter)
                 <tr>
                     <th scope="row">{{ $loop->iteration }}</th>
-                    <td>{{ $dokter->no_rekam_medis }}</td>
                     <td>{{ $dokter->nama_dokter }}</td>
-                    <td>{{ $dokter->jenis_kelamin }}</td>
-                    <td>{{ \Carbon\Carbon::parse($dokter->tanggal_lahir)->format('d-m-Y') }}</td>
+                    <td>{{ $dokter->nomor_sip }}</td>
+                    <td>{{ $dokter->spesialisasi }}</td>
+                    <td>{{ $dokter->no_hp }}</td>
                     <td>{{ $dokter->alamat }}</td>
-                    <td>{{ $dokter->no_telepon }}</td>
-                    <td>{{ $dokter->golongan_darah }}</td>
+                    <td>{{ $dokter->status }}</td>
                     <td class="d-flex justify-content-center gap-2">
                         <a class="btn btn-warning" href="{{ route('dokter.edit', $dokter) }}" role="button">Edit</a>
 
