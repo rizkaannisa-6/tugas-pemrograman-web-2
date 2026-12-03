@@ -23,7 +23,7 @@ class DokterController extends Controller
      */
     public function create()
     {
-        //
+        return view('dokter.create', ['title' => 'Create Dokter']);
     }
 
     /**
@@ -31,7 +31,29 @@ class DokterController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        $validated = $request->validate([
+        'nama_dokter' => 'required',
+        'nomor_sip' => 'required|regex:/^SIP-\d{8}$/',
+        'spesialisasi' => 'required',
+        'no_hp' => 'required|numeric|digits:12',
+        'alamat' => 'required',
+        'status' => 'required',
+    ],
+    [
+        'nama_dokter.required' => 'Nama Dokter wajib diisi',
+        'nomor_sip.required' => 'Nomor SIP wajib diisi',
+        'nomor_sip.regex' => 'Nomor SIP harus memiliki format SIP-########',
+        'spesialisasi.required' => 'Spesialisasi wajib diisi',
+        'no_hp.required' => 'No HP wajib diisi',
+        'no_hp.numeric' => 'No HP wajib berupa angka',
+        'no_hp.digits' => 'No HP harus memiliki 12 digit',
+        'alamat.required' => 'Alamat wajib diisi',
+        'status.required' => 'Status wajib diisi',
+    ]);
+
+
+    Dokter::create($validated);
+    return to_route('dokter.index')->withSuccess('Data dokter berhasil ditambahkan');
     }
 
     /**

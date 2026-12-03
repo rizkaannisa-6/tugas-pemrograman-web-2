@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('nama_dokter');
             $table->string('nomor_sip')->unique();
             $table->string('spesialisasi');
-            $table->string('no_hp', 20);
+            $table->string('no_hp', 12);
             $table->text('alamat');
             $table->enum('status', ['Aktif', 'Tidak Aktif'])->default('Aktif');
             $table->timestamps();
