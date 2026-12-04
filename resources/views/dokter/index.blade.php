@@ -35,6 +35,7 @@
                     <td>{{ $dokter->alamat }}</td>
                     <td>{{ $dokter->status }}</td>
                     <td class="d-flex justify-content-center gap-2">
+
                         <a class="btn btn-warning" href="{{ route('dokter.edit', $dokter) }}" role="button">Edit</a>
 
                         <form method="POST" action="{{ route('dokter.destroy', $dokter) }}" class="d-inline">

@@ -37,3 +37,5 @@ class Pemeriksaan extends Model
         return $this->belongsTo(Pasien::class);
     }
 }
+
+

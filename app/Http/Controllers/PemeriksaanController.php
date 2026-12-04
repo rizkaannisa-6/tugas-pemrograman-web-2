@@ -12,7 +12,10 @@ class PemeriksaanController extends Controller
      */
     public function index()
     {
-        
+        return view('pemeriksaan.index', [
+            'title' => 'Pemeriksaan',
+            'pemeriksaans' => Pemeriksaan::with('dokter', 'pasien')->get(),
+        ]);
     }
 
     /**

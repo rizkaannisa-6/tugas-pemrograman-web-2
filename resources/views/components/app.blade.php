@@ -23,7 +23,7 @@
                 <div class="navbar-nav ms-auto">
                     <a class="nav-link active" href="{{ route('pasien.index') }}">Pasien</a>
                     <a class="nav-link" href="{{ route('dokter.index') }}">Dokter</a>
-                    <a class="nav-link" href="#">Pemeriksaan</a>
+                    <a class="nav-link" href="{{ route('pemeriksaan.index') }}">Pemeriksaan</a>
                 </div>
             </div>
         </div>

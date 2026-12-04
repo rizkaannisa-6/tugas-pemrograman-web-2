@@ -14,7 +14,7 @@ class DokterController extends Controller
     {
         return view('dokter.index', [
             'title' => 'Dokter',
-            'dokters' => Dokter::latest()->get(),
+            'dokters' => Dokter::with('pemeriksaans')->get(),
         ]);
     }
 
@@ -61,7 +61,10 @@ class DokterController extends Controller
      */
     public function show(Dokter $dokter)
     {
-        //
+        return view('dokter.show', [
+            'title' => 'Detail Dokter '.$dokter->name,
+            'dokters' => $dokter,
+        ]);
     }
 
     /**
