@@ -18,6 +18,7 @@
                 <th scope="col">Nama Pasien</th>
                 <th scope="col">Tanggal Pemeriksaan</th>
                 <th scope="col">Keluhan</th>
+                <th scope="col">Diagnosis</th>
                 <th scope="col">Tindakan</th>
                 <th scope="col">Biaya</th>
                 <th scope="col">Catatan</th>
@@ -33,6 +34,7 @@
                     <td>{{ $pemeriksaan->pasien->nama_pasien ?? $pemeriksaan->pasien_id }}</td>
                     <td>{{ \Carbon\Carbon::parse($pemeriksaan->tanggal_pemeriksaan)->format('d-m-Y') }}</td>
                     <td>{{ $pemeriksaan->keluhan }}</td>
+                    <td>{{ $pemeriksaan->diagnosis }}</td>
                     <td>{{ $pemeriksaan->tindakan }}</td>
                     <td>Rp {{ number_format($pemeriksaan->biaya, 0, ',', '.') }}</td>
                     <td>{{ $pemeriksaan->catatan }}</td>

@@ -7,17 +7,12 @@
 
     <ul class="list-group">
 
-        <li class="list-group-item">Nama : {{ $dokters->nama_dokter }}</li>
-        <li class="list-group-item">Nomor SIP : {{ $dokters->nomor_sip }}</li>
-        <li class="list-group-item">Spesialisasi : {{ $dokters->spesialisasi }}</li>
-        <li class="list-group-item">Nomor HP : {{ $dokters->no_hp }}</li>
-        <li class="list-group-item">Alamat : {{ $dokters->alamat }}</li>
-        <li class="list-group-item">Status : {{ $dokters->status }}</li>
-
-        @foreach ($dokters->pemeriksaans as $pemeriksaan)
-            <li class="list-group-item">{{ $pemeriksaan->nama_pemeriksaan }}</li>
-        @endforeach
-
+        <li class="list-group-item"><strong>Nama : </strong>{{ $dokters->nama_dokter }}</li>
+        <li class="list-group-item"><strong>Nomor SIP : </strong>{{ $dokters->nomor_sip }}</li>
+        <li class="list-group-item"><strong>Spesialisasi : </strong>{{ $dokters->spesialisasi }}</li>
+        <li class="list-group-item"><strong>Nomor HP : </strong>{{ $dokters->no_hp }}</li>
+        <li class="list-group-item"><strong>Alamat : </strong>{{ $dokters->alamat }}</li>
+        <li class="list-group-item"><strong>Status : </strong>{{ $dokters->status }}</li>
     </ul>
 
 </x-app>

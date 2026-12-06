@@ -69,7 +69,12 @@ class PemeriksaanController extends Controller
      */
     public function show(Pemeriksaan $pemeriksaan)
     {
-        //
+        return view('pemeriksaan.show', [
+            'title' => 'Detail Pemeriksaan '. $pemeriksaan->pasien->nama_pasien,
+            'dokter' => $pemeriksaan->dokter,
+            'pasien' => $pemeriksaan->pasien,
+            'pemeriksaan' => $pemeriksaan,
+        ]);
     }
 
     /**
