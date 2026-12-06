@@ -18,7 +18,7 @@ class DokterFactory extends Factory
     public function definition(): array
     {
         return [
-            'nama_dokter' => fake()->name(),
+            'nama_dokter' => 'dr. ' . fake()->firstName() . ' ' . fake()->lastName(),
             'nomor_sip' => fake()->unique()->numerify('SIP-########'),
             'spesialisasi' => fake()->randomElement([
                 'Umum',

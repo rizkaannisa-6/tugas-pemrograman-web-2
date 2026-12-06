@@ -14,7 +14,7 @@ class PemeriksaanController extends Controller
     {
         return view('pemeriksaan.index', [
             'title' => 'Pemeriksaan',
-            'pemeriksaans' => Pemeriksaan::with('dokter', 'pasien')->get(),
+            'pemeriksaans' => Pemeriksaan::with('dokter', 'pasien')->latest('tanggal_pemeriksaan')->get(),
         ]);
     }
 

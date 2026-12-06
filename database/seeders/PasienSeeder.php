@@ -12,7 +12,7 @@ class PasienSeeder extends Seeder
      */
     public function run(): void
     {
-        Pasien::factory(150)->create();
+        Pasien::factory(100)->create();
 
     }
 }

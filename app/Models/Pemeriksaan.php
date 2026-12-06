@@ -5,6 +5,8 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use App\Models\Dokter;
+use App\Models\Pasien;
 
 class Pemeriksaan extends Model
 {
@@ -22,19 +24,14 @@ class Pemeriksaan extends Model
     'catatan',
     ];
 
-    protected function casts(): array
-    {
-        return ['tanggal_pemeriksaan' => 'date','biaya' => 'decimal:2',];
-    }
-
     public function dokter(): BelongsTo
     {
-        return $this->belongsTo(Dokter::class);
+        return $this->belongsTo(Dokter::class, 'dokter_id');
     }
 
     public function pasien(): BelongsTo
     {
-        return $this->belongsTo(Pasien::class);
+        return $this->belongsTo(Pasien::class, 'pasien_id');
     }
 }
 

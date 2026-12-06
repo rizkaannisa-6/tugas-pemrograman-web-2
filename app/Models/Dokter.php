@@ -21,6 +21,6 @@ class Dokter extends Model
 
     public function pemeriksaans(): HasMany
     {
-        return $this->hasMany(Pemeriksaan::class);
+        return $this->hasMany(Pemeriksaan::class, 'dokter_id');
     }
 }

@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -24,7 +25,7 @@ class Pasien extends Model
 
     public function pemeriksaans(): HasMany
     {
-        return $this->hasMany(Pemeriksaan::class);
+        return $this->hasMany(Pemeriksaan::class, 'pasien_id');
     }
 
 }

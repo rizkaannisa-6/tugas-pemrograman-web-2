@@ -62,7 +62,7 @@ class DokterController extends Controller
     public function show(Dokter $dokter)
     {
         return view('dokter.show', [
-            'title' => 'Detail Dokter '.$dokter->name,
+            'title' => 'Detail Dokter '.$dokter->nama_dokter,
             'dokters' => $dokter,
         ]);
     }

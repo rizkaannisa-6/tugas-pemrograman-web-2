@@ -19,12 +19,14 @@ return new class extends Migration
 
             $table->date('tanggal_pemeriksaan');
             $table->text('keluhan');
-            $table->text('diagnosis');
-            $table->text('tindakan');
-            $table->decimal('biaya', 12, 2);
+            $table->text('diagnosis')->nullable();;
+            $table->text('tindakan')->nullable();;
+            $table->decimal('biaya', 10, 2)->default(0);;
             $table->text('catatan')->nullable();
 
             $table->timestamps();
+
+            $table->unique(['pasien_id', 'tanggal_pemeriksaan']);
         });
     }
 
