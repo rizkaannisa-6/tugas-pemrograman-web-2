@@ -21,7 +21,6 @@ Route::resource('pasien', PasienController::class)->except(['index']);
 // Halaman Dokter
 Route::resource('dokter', DokterController::class);
 
-Route::get('/', [PasienController::class, 'index'])->name('pasien.index');
 Route::get('/dokter', [DokterController::class, 'index'])->name('dokter.index');
 Route::get('/dokter/create', [DokterController::class, 'create'])->name('dokter.create');
 Route::post('/dokter/store', [DokterController::class, 'store'])->name('dokter.store');
@@ -33,7 +32,6 @@ Route::get('/dokter/{dokter}', [DokterController::class, 'show'])->name('dokter.
 // Halaman Pemeriksaan
 Route::resource('pemeriksaan', PemeriksaanController::class);
 
-Route::get('/', [PasienController::class, 'index'])->name('pasien.index');
 Route::get('/pemeriksaan', [PemeriksaanController::class, 'index'])->name('pemeriksaan.index');
 Route::get('/pemeriksaan/create', [PemeriksaanController::class, 'create'])->name('pemeriksaan.create');
 Route::post('/pemeriksaan/store', [PemeriksaanController::class, 'store'])->name('pemeriksaan.store');
