@@ -125,6 +125,7 @@ class PemeriksaanController extends Controller
      */
     public function destroy(Pemeriksaan $pemeriksaan)
     {
-        //
+        $pemeriksaan->delete();
+        return to_route('pemeriksaan.index')->withSuccess('Data pemeriksaan berhasil dihapus');
     }
 }
