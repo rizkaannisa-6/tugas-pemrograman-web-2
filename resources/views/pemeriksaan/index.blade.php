@@ -8,9 +8,10 @@
         </div>
     @endif
 
-    <a class="btn btn-primary" href="{{ route('pemeriksaan.create') }}" role="button">Create Pemeriksaan</a>
+    <a class="btn btn-primary mb-3" href="{{ route('pemeriksaan.create') }}" role="button">Create Pemeriksaan</a>
 
-    <table class="table table-striped table-hover table-bordered align-middle text-middle text-center mt-3">
+    <table id="example"
+        class="table table-striped table-hover table-bordered align-middle text-middle text-center mt-3">
         <thead class="table-primary align-middle text-center">
             <tr>
                 <th scope="col">#</th>
